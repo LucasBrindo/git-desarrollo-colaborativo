@@ -60,7 +60,8 @@ git push
 ```sh
 git remote add <alias> <url-al-remoto>
 git remote add origin https://github.com/mlapeducacionit/80746-git-desarrollo-colaborativo.git
-```
+                  https://github.com/LucasBrindo/git-desarrollo-colaborativo.git
+```   
 
 ## Controlar que se haya colocando la url en el local
 
